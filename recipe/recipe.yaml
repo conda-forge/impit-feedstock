@@ -1,5 +1,5 @@
 context:
-  version: "0.15.3"
+  version: "0.15.4"
 
 package:
   name: impit
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/i/impit/impit-${{ version }}.tar.gz
-  sha256: 58da7ea821383b428f04a30ca5d35950760f0b2ea77f0e4455424969218ca7eb
+  sha256: dae6408dc1c1899b6a38ae929b08fb05721ace8e829c2a7ec9b0ddde68401188
 
 build:
-  number: 1
+  number: 0
   script:
     # reqwest's http3 feature (used by impit) is gated behind this cfg flag.
     # Setting it here works on all platforms, unlike an inline `env` prefix.
